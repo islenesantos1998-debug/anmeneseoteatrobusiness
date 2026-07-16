@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagnóstico Organizacional | O TEATRO BUSINESS</title>
+    <style>
+        /* =========================================
+           PALETA DE CORES (Baseada no site O Teatro Business)
+           ========================================= */
+        :root {
+            --cor-principal: #B05DFA; /* Roxo do botão 'Desenvolver Minha Equipe' */
+            --cor-secundaria: #4A80FF; /* Azul do botão 'Desenvolvimento Pessoal' */
+            --cor-fundo: #0A0A0A;     /* Fundo quase preto (igual ao site) */
+            --cor-texto: #FFFFFF;     /* Texto branco */
+            --cor-texto-secundario: #A1A1AA; /* Texto cinza claro para subtítulos */
+            --cor-caixa: #161616;     /* Fundo dos campos levemente mais claro que o fundo */
+            --cor-borda: #333333;     /* Bordas sutis */
+        }
+
+        body {
+            font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+            margin: 0;
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #0A0A0A;
+            padding: 40px;
+            border-radius: 8px;
+            border: 1px solid var(--cor-borda);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+            border-top: 5px solid var(--cor-principal);
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--cor-texto);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+            font-weight: 800;
+        }
+
+        p.subtitle {
+            text-align: center;
+            color: var(--cor-texto-secundario);
+            font-size: 0.9em;
+            margin-bottom: 40px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .intro-box {
+            background-color: var(--cor-caixa);
+            border-left: 4px solid var(--cor-principal);
+            padding: 20px;
+            border-radius: 4px;
+            margin-bottom: 30px;
+            font-size: 0.95em;
+            color: #D4D4D8;
+        }
+        
+        .intro-box strong {
+            color: var(--cor-texto);
+        }
+
+        h2 {
+            font-size: 1.2em;
+            color: var(--cor-principal);
+            border-bottom: 1px solid var(--cor-borda);
+            padding-bottom: 10px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            font-size: 0.9em;
+            color: #E4E4E7;
+        }
+
+        input[type="text"], 
+        input[type="email"], 
+        input[type="tel"], 
+        input[type="number"], 
+        textarea, 
+        select {
+            width: 100%;
+            padding: 12px;
+            background-color: var(--cor-caixa);
+            border: 1px solid var(--cor-borda);
+            color: #FFFFFF;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-family: inherit;
+            transition: all 0.3s ease;
+            height: 40px;
+        }
+
+        textarea {
+            height: 100px;
+        }
+
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: var(--cor-principal);
+            box-shadow: 0 0 0 2px rgba(176, 93, 250, 0.2); 
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .checkbox-group label {
+            display: inline-flex;
+            align-items: center;
+            font-weight: normal;
+            margin-right: 20px;
+            cursor: pointer;
+            color: #D4D4D8;
+        }
+
+        .checkbox-group input[type="checkbox"],
+        .checkbox-group input[type="radio"] {
+            margin-right: 8px;
+            accent-color: var(--cor-principal);
+            width: 16px;
+            height: 16px;
+        }
+
+        button.submit-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background-color: var(--cor-principal);
+            color: #FFFFFF;
+            border: none;
+            border-radius: 4px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Diagnóstico Organizacional</h1>
+    <p class="subtitle">O Teatro Business</p>
+
+    <div class="intro-box">
+        <strong>Parabéns por investir no desenvolvimento da sua equipe!</strong><br><br>
+        O STAR BUSINESS é um programa que utiliza metodologias teatrais e vivenciais para potencializar competências como comunicação, inteligência emocional, criatividade e presença corporativa.<br><br>
+        <em>Todas as informações serão utilizadas exclusivamente para personalizar o programa da sua empresa.</em>
+    </div>
+
+    <form action="#" method="POST">
+        
+        <h2>1. Dados da Empresa</h2>
+        <div class="grid-2">
+            <div class="form-group">
+                <label>Empresa *</label>
+                <input type="text" required>
+            </div>
+            <div class="form-group">
+                <label>Segmento da empresa</label>
+                <input type="text">
+            </div>
+            <div class="form-group">
+                <label>Nome do Responsável *</label>
+                <input type="text" required>
+            </div>
+            <div class="form-group">
+                <label>Cargo *</label>
+                <input type="text" required>
+            </div>
+            <div class="form-group">
+                <label>E-mail *</label>
+                <input type="email" required>
+            </div>
+            <div class="form-group">
+                <label>Telefone / WhatsApp *</label>
+                <input type="tel" required>
+            </div>
+        </div>
+
+        <h2>2. Conhecendo sua Equipe</h2>
+        <div class="form-group">
+            <label>Para qual equipe será destinado o Programa? *</label>
+            <input type="text" required>
+        </div>
+        <div class="grid-2">
+            <div class="form-group">
+                <label>Quantidade de colaboradores</label>
+                <input type="number">
+            </div>
+            <div class="form-group">
+                <label>Faixa etária predominante</label>
+                <select>
+                    <option>Selecione...</option>
+                    <option>18–25</option>
+                    <option>26–35</option>
+                    <option>36–45</option>
+                    <option>46–55</option>
+                    <option>55+</option>
+                </select>
+            </div>
+        </div>
+
+        <h2>3. Metas e Prioridades</h2>
+        <div class="form-group">
+            <label>Quais resultados você espera alcançar com esta equipe? *</label>
+            <textarea rows="4" placeholder="Descreva os principais desafios e o que deseja transformar..." required></textarea>
+        </div>
+
+        <div class="form-group">
+            <label>Quais competências devem receber prioridade máxima? (Selecione as principais)</label>
+            <div class="checkbox-group grid-2">
+                <label><input type="checkbox" name="comp"> Comunicação</label>
+                <label><input type="checkbox" name="comp"> Sociabilidade</label>
+                <label><input type="checkbox" name="comp"> Criatividade</label>
+                <label><input type="checkbox" name="comp"> Inteligência Emocional</label>
+                <label><input type="checkbox" name="comp"> Liderança</label>
+                <label><input type="checkbox" name="comp"> Improvisação</label>
+                <label><input type="checkbox" name="comp"> Concentração</label>
+                <label><input type="checkbox" name="comp"> Expressão Corporal</label>
+            </div>
+        </div>
+
+        <button type="submit" class="submit-btn">Enviar Diagnóstico</button>
+    </form>
+</div>
+
+</body>
+</html>
